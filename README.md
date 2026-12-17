@@ -1,4 +1,4 @@
-## Hi there 👋
+I'm currently working on improving my data analysis skills
 
 <!--
 **christos-s33/christos-s33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
